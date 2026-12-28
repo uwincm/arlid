@@ -1,6 +1,9 @@
 This README file describes which scripts create which figures.
 
-See requirements.txt for the Python dependencies.
+See requirements.txt for the Python dependencies used for the original
+publication. For reproducibility, using Pixi with the pixi.toml and pixi.lock
+files at the top level of the repository is recommended. See the top level
+README.md.
 
 The 8 figures are organized into these directories by theme:
 - methodology (Figs. 1, 2, and 3)

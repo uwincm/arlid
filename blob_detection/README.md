@@ -8,6 +8,14 @@ AR objects, and deep tropics mask from ERA5 data for ARLiD.
 
 ## Setting up the Python environment
 
+**Recommended:** Use Pixi with the `pixi.toml` and `pixi.lock` files at the
+top level of the repository, for reproducibility. See the top level
+`README.md`. With Pixi, run the scripts with `pixi run python ...` or after
+activating the environment with `pixi shell`.
+
+The instructions below, using `requirements.txt`, are how the environment
+was set up for the original publication.
+
 A `requirements.txt` file is included to help set up a Python
 virtual environment using PIP. You should be able to generate the 
 virtual environment like this:
